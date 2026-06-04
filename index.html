@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UP Board Shiksha | Educational Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2><i class="fa-solid fa-graduation-cap"></i> UP Board <span>Shiksha</span></h2>
+        </div>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#notices">Updates</a></li>
+                <li><a href="#quiz">Daily Quiz</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Empowering UP Board Students for Success</h1>
+            <p>Access free study materials, syllabus breakdowns, model papers, and interactive quizzes designed according to the latest NCERT guidelines.</p>
+            <a href="#resources" class="btn-primary">Explore Resources</a>
+        </div>
+    </section>
+
+    <section id="notices" class="notices-section">
+        <div class="section-title">
+            <h2><i class="fa-solid fa-bell"></i> Latest Board Updates</h2>
+            <p>Stay informed with the most recent announcements</p>
+        </div>
+        <div class="notice-container">
+            <div class="notice-card new">
+                <span class="date">June 2026</span>
+                <h3>Scrutiny Registration Open</h3>
+                <p>Students unsatisfied with their board results can now apply online for answer script evaluation.</p>
+            </div>
+            <div class="notice-card">
+                <span class="date">May 2026</span>
+                <h3>Compartment Exam Schedule</h3>
+                <p>The tentative dates for Class 10 and 12 compartment exams have been released. Check your center details.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="resources" class="resources">
+        <div class="section-title">
+            <h2>Study Resources</h2>
+            <p>Select your standard to access curated materials</p>
+        </div>
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+                <h3>Class 10 (High School)</h3>
+                <p>NCERT Solutions, Hindi & English medium notes, and past 5 years' question papers.</p>
+                <ul class="resource-links">
+                    <li><a href="#"><i class="fa-solid fa-file-pdf"></i> Science Syllabus</a></li>
+                    <li><a href="#"><i class="fa-solid fa-file-pdf"></i> Mathematics Notes</a></li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fa-solid fa-atom"></i></div>
+                <h3>Class 12 (Intermediate)</h3>
+                <p>Comprehensive material for Physics, Chemistry, Mathematics, Biology, Arts, and Commerce streams.</p>
+                <ul class="resource-links">
+                    <li><a href="#"><i class="fa-solid fa-file-pdf"></i> Physics Practicals Guide</a></li>
+                    <li><a href="#"><i class="fa-solid fa-file-pdf"></i> Computer Science Syllabus</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="quiz-section">
+        <div class="section-title">
+            <h2>Interactive Mock Practice</h2>
+            <p>Test your knowledge with quick daily questions</p>
+        </div>
+        <div class="quiz-box" id="quizBox">
+            <div class="quiz-header">
+                <span class="subject-tag">Physics / Computer Science</span>
+                <h3 id="question-text">Loading Question...</h3>
+            </div>
+            <div class="quiz-options" id="options-container">
+                </div>
+            <button id="submit-btn" class="btn-quiz" disabled>Verify Answer</button>
+            <div id="quiz-feedback" class="feedback-msg"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 UP Board Shiksha Portal. Built for student excellence.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
